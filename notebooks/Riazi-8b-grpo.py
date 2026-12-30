@@ -419,7 +419,7 @@ def _():
 
 @app.cell
 def _():
-    # model.push_to_hub_merged("azherali/Riazi-8B-GRPO", tokenizer, save_method = "merged_16bit")
+    # model.push_to_hub_merged("azherali/Riazi-8B-Instruct", tokenizer, save_method = "merged_16bit")
     return
 
 
@@ -634,7 +634,6 @@ def _(pd, pipeline):
 
     #        * 2 = 2.0 = 2.00
     #        * 5 = 5.000
-    #        * 5.34 = 5.00
     #        * Ignore insignificant trailing zeros in decimals.
     #     5. If both answers represent the same numeric value, return:
     #        True
