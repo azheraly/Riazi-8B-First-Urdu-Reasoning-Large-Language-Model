@@ -98,7 +98,7 @@ def main(file_path="../results/aqal-instruct_correct.csv"):
             data.append(dat)
 
     scores_df = pd.DataFrame(data)
-    scores_df.to_csv("results/aqal_evaluation_scores.csv", index=False)
+    scores_df.to_csv("results/riazi_evaluation_scores.csv", index=False)
 
 
 def summarize_llm_judge_results():
